@@ -54509,6 +54509,361 @@
   },
   {
     "answer": {
+      "optionId": "o1",
+      "state": "verified"
+    },
+    "evidence": [
+      {
+        "authority": "official",
+        "checkedAt": "2026-12-03",
+        "title": "Конституция Российской Федерации — Минюст России",
+        "url": "https://www.minjust.gov.ru/ru/documents/8011/"
+      },
+      {
+        "authority": "official",
+        "checkedAt": "2026-12-03",
+        "title": "Число субъектов Российской Федерации по типам — Саха(Якутия)стат",
+        "url": "https://14.rosstat.gov.ru/storage/mediabank/12%20%D0%B8%D1%8E%D0%BD%D1%8F%20%D0%94%D0%B5%D0%BD%D1%8C%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B83.pdf#page=1"
+      },
+      {
+        "authority": "official",
+        "checkedAt": "2026-12-03",
+        "title": "Еврейская автономная область — Росводресурсы",
+        "url": "https://voda.gov.ru/maps/evreyskaya-avtonomnaya-oblast/"
+      }
+    ],
+    "explanation": {
+      "ru": "Еврейская автономная область — единственная автономная область в перечне статьи 65 Конституции РФ. Её административный центр — Биробиджан. Область была образована в 1934 году."
+    },
+    "id": "addition-russia-federal-subjects-autonomous-oblasts",
+    "occurrences": [],
+    "options": [
+      {
+        "id": "o1",
+        "zh": "1"
+      },
+      {
+        "id": "o2",
+        "zh": "3"
+      },
+      {
+        "id": "o3",
+        "zh": "2"
+      },
+      {
+        "id": "o4",
+        "zh": "4"
+      }
+    ],
+    "origin": "addition",
+    "parseWarnings": [],
+    "questionRu": "Сколько в России автономных областей?",
+    "questionZh": null,
+    "topic": "Россия и межкультурный блок",
+    "topicSource": "authored"
+  },
+  {
+    "answer": {
+      "optionId": "o4",
+      "state": "verified"
+    },
+    "evidence": [
+      {
+        "authority": "official",
+        "checkedAt": "2026-12-03",
+        "title": "Конституция Российской Федерации — Минюст России",
+        "url": "https://www.minjust.gov.ru/ru/documents/8011/"
+      },
+      {
+        "authority": "official",
+        "checkedAt": "2026-12-03",
+        "title": "Число субъектов Российской Федерации по типам — Саха(Якутия)стат",
+        "url": "https://14.rosstat.gov.ru/storage/mediabank/12%20%D0%B8%D1%8E%D0%BD%D1%8F%20%D0%94%D0%B5%D0%BD%D1%8C%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B83.pdf#page=1"
+      },
+      {
+        "authority": "official",
+        "checkedAt": "2026-12-03",
+        "title": "Устав Тюменской области, статья 12",
+        "url": "https://base.garant.ru/18701389/da762a68a9574b563d3f79bbbf5a8070/"
+      }
+    ],
+    "explanation": {
+      "ru": "В статье 65 Конституции РФ перечислены четыре автономных округа. Это Ненецкий и Чукотский автономные округа, Ханты-Мансийский автономный округ — Югра и Ямало-Ненецкий автономный округ. Ханты-Мансийский и Ямало-Ненецкий округа входят в состав Тюменской области."
+    },
+    "id": "addition-russia-federal-subjects-autonomous-okrugs",
+    "occurrences": [],
+    "options": [
+      {
+        "id": "o1",
+        "zh": "3"
+      },
+      {
+        "id": "o2",
+        "zh": "2"
+      },
+      {
+        "id": "o3",
+        "zh": "5"
+      },
+      {
+        "id": "o4",
+        "zh": "4"
+      }
+    ],
+    "origin": "addition",
+    "parseWarnings": [],
+    "questionRu": "Сколько в России автономных округов?",
+    "questionZh": null,
+    "topic": "Россия и межкультурный блок",
+    "topicSource": "authored"
+  },
+  {
+    "answer": {
+      "optionId": "o2",
+      "state": "verified"
+    },
+    "evidence": [
+      {
+        "authority": "official",
+        "checkedAt": "2026-12-03",
+        "title": "Конституция Российской Федерации — Минюст России",
+        "url": "https://www.minjust.gov.ru/ru/documents/8011/"
+      },
+      {
+        "authority": "official",
+        "checkedAt": "2026-12-03",
+        "title": "Число субъектов Российской Федерации по типам — Саха(Якутия)стат",
+        "url": "https://14.rosstat.gov.ru/storage/mediabank/12%20%D0%B8%D1%8E%D0%BD%D1%8F%20%D0%94%D0%B5%D0%BD%D1%8C%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B83.pdf#page=1"
+      }
+    ],
+    "explanation": {
+      "ru": "В перечне статьи 65 Конституции РФ указаны три города федерального значения. Это Москва, Санкт-Петербург и Севастополь. Статус Москвы как столицы закреплён в статье 70 Конституции РФ."
+    },
+    "id": "addition-russia-federal-subjects-federal-cities",
+    "occurrences": [],
+    "options": [
+      {
+        "id": "o1",
+        "zh": "2"
+      },
+      {
+        "id": "o2",
+        "zh": "3"
+      },
+      {
+        "id": "o3",
+        "zh": "4"
+      },
+      {
+        "id": "o4",
+        "zh": "5"
+      }
+    ],
+    "origin": "addition",
+    "parseWarnings": [],
+    "questionRu": "Сколько в России городов федерального значения?",
+    "questionZh": null,
+    "topic": "Россия и межкультурный блок",
+    "topicSource": "authored"
+  },
+  {
+    "answer": {
+      "optionId": "o1",
+      "state": "verified"
+    },
+    "evidence": [
+      {
+        "authority": "official",
+        "checkedAt": "2026-12-03",
+        "title": "Конституция Российской Федерации — Минюст России",
+        "url": "https://www.minjust.gov.ru/ru/documents/8011/"
+      },
+      {
+        "authority": "official",
+        "checkedAt": "2026-12-03",
+        "title": "Число субъектов Российской Федерации по типам — Саха(Якутия)стат",
+        "url": "https://14.rosstat.gov.ru/storage/mediabank/12%20%D0%B8%D1%8E%D0%BD%D1%8F%20%D0%94%D0%B5%D0%BD%D1%8C%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B83.pdf#page=1"
+      }
+    ],
+    "explanation": {
+      "ru": "В перечне статьи 65 Конституции РФ девять краёв. К этому типу относятся, например, Камчатский, Красноярский и Краснодарский края. Статус края определяется Конституцией РФ и уставом края."
+    },
+    "id": "addition-russia-federal-subjects-krais",
+    "occurrences": [],
+    "options": [
+      {
+        "id": "o1",
+        "zh": "9"
+      },
+      {
+        "id": "o2",
+        "zh": "7"
+      },
+      {
+        "id": "o3",
+        "zh": "8"
+      },
+      {
+        "id": "o4",
+        "zh": "10"
+      }
+    ],
+    "origin": "addition",
+    "parseWarnings": [],
+    "questionRu": "Сколько краёв входит в состав Российской Федерации?",
+    "questionZh": null,
+    "topic": "Россия и межкультурный блок",
+    "topicSource": "authored"
+  },
+  {
+    "answer": {
+      "optionId": "o3",
+      "state": "verified"
+    },
+    "evidence": [
+      {
+        "authority": "official",
+        "checkedAt": "2026-12-03",
+        "title": "Конституция Российской Федерации — Минюст России",
+        "url": "https://www.minjust.gov.ru/ru/documents/8011/"
+      },
+      {
+        "authority": "official",
+        "checkedAt": "2026-12-03",
+        "title": "Число субъектов Российской Федерации по типам — Саха(Якутия)стат",
+        "url": "https://14.rosstat.gov.ru/storage/mediabank/12%20%D0%B8%D1%8E%D0%BD%D1%8F%20%D0%94%D0%B5%D0%BD%D1%8C%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B83.pdf#page=1"
+      }
+    ],
+    "explanation": {
+      "ru": "В статье 65 Конституции РФ перечислены 48 областей. Среди них Калининградская, Московская и Сахалинская области. Это самый многочисленный тип субъектов в конституционном перечне."
+    },
+    "id": "addition-russia-federal-subjects-oblasts",
+    "occurrences": [],
+    "options": [
+      {
+        "id": "o1",
+        "zh": "45"
+      },
+      {
+        "id": "o2",
+        "zh": "46"
+      },
+      {
+        "id": "o3",
+        "zh": "48"
+      },
+      {
+        "id": "o4",
+        "zh": "50"
+      }
+    ],
+    "origin": "addition",
+    "parseWarnings": [],
+    "questionRu": "Сколько субъектов РФ имеют статус области?",
+    "questionZh": null,
+    "topic": "Россия и межкультурный блок",
+    "topicSource": "authored"
+  },
+  {
+    "answer": {
+      "optionId": "o4",
+      "state": "verified"
+    },
+    "evidence": [
+      {
+        "authority": "official",
+        "checkedAt": "2026-12-03",
+        "title": "Конституция Российской Федерации — Минюст России",
+        "url": "https://www.minjust.gov.ru/ru/documents/8011/"
+      },
+      {
+        "authority": "official",
+        "checkedAt": "2026-12-03",
+        "title": "Число субъектов Российской Федерации по типам — Саха(Якутия)стат",
+        "url": "https://14.rosstat.gov.ru/storage/mediabank/12%20%D0%B8%D1%8E%D0%BD%D1%8F%20%D0%94%D0%B5%D0%BD%D1%8C%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B83.pdf#page=1"
+      }
+    ],
+    "explanation": {
+      "ru": "В статье 65 Конституции РФ перечислены 24 республики. Среди них Татарстан, Карелия и Саха (Якутия). У каждой республики есть собственная конституция и законодательство."
+    },
+    "id": "addition-russia-federal-subjects-republics",
+    "occurrences": [],
+    "options": [
+      {
+        "id": "o1",
+        "zh": "22"
+      },
+      {
+        "id": "o2",
+        "zh": "26"
+      },
+      {
+        "id": "o3",
+        "zh": "21"
+      },
+      {
+        "id": "o4",
+        "zh": "24"
+      }
+    ],
+    "origin": "addition",
+    "parseWarnings": [],
+    "questionRu": "Сколько республик входит в состав Российской Федерации?",
+    "questionZh": null,
+    "topic": "Россия и межкультурный блок",
+    "topicSource": "authored"
+  },
+  {
+    "answer": {
+      "optionId": "o2",
+      "state": "verified"
+    },
+    "evidence": [
+      {
+        "authority": "official",
+        "checkedAt": "2026-12-03",
+        "title": "Конституция Российской Федерации — Минюст России",
+        "url": "https://www.minjust.gov.ru/ru/documents/8011/"
+      },
+      {
+        "authority": "official",
+        "checkedAt": "2026-12-03",
+        "title": "Число субъектов Российской Федерации по типам — Саха(Якутия)стат",
+        "url": "https://14.rosstat.gov.ru/storage/mediabank/12%20%D0%B8%D1%8E%D0%BD%D1%8F%20%D0%94%D0%B5%D0%BD%D1%8C%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B83.pdf#page=1"
+      }
+    ],
+    "explanation": {
+      "ru": "В перечне статьи 65 Конституции РФ указано 89 субъектов. В нём шесть типов субъектов, включая республики, края и области. Каждый субъект представлен в Совете Федерации двумя сенаторами."
+    },
+    "id": "addition-russia-federal-subjects-total",
+    "occurrences": [],
+    "options": [
+      {
+        "id": "o1",
+        "zh": "85"
+      },
+      {
+        "id": "o2",
+        "zh": "89"
+      },
+      {
+        "id": "o3",
+        "zh": "83"
+      },
+      {
+        "id": "o4",
+        "zh": "92"
+      }
+    ],
+    "origin": "addition",
+    "parseWarnings": [],
+    "questionRu": "Сколько всего субъектов входит в состав Российской Федерации?",
+    "questionZh": null,
+    "topic": "Россия и межкультурный блок",
+    "topicSource": "authored"
+  },
+  {
+    "answer": {
       "gloss": "Чжан Имоу — режиссёр фильма «Красный гаолян» по прозе Мо Яня",
       "optionId": "cin-cn-red-sorghum",
       "state": "verified"
